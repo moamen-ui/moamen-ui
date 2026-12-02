@@ -11,3 +11,5 @@ I'm a frontend developer.
 I use AI tools to help me prepare and check translations and code. I read and test my changes before I send them, and I answer reviewers myself.
 
 My contributions are listed in [arabize](https://github.com/moamen-ui/arabize).
+
+[LinkedIn](https://www.linkedin.com/in/moamen/)
