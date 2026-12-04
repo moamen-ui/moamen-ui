@@ -8,9 +8,11 @@ Founder of [PinSay](https://pinsay.dev). Frontend architect in Riyadh with 16+ y
 
 [pinsay.dev](https://pinsay.dev) · [CLI](https://github.com/pinsay-dev/pinsay-cli) · [Browser extension](https://chromewebstore.google.com/detail/pinsay/mbigbdbfinpebboelnjfahidmcmepoek) · [YouTube](https://youtube.com/@pin_say)
 
-## Open source
+## Open source: Taareeb (تعريب)
 
-I bring open source projects to Arabic: translations, right-to-left (RTL) layout fixes, and Arabic docs. The list of my pull requests, with their status, is in [arabize](https://github.com/moamen-ui/arabize).
+I bring open source projects to Arabic: translations, right-to-left (RTL) layout fixes, Arabic fonts and Arabic docs. 54 pull requests so far, 14 merged, including PicGo, Dozzle, MDXEditor, django-jazzmin and docmd. The goal is 100 merged.
+
+The full list, the contributing guide and a ready-made AI prompt (it reads each project's policy first) are in **[taareeb](https://github.com/moamen-ui/taareeb)**. Suggest a project or join in.
 
 I use AI tools to help prepare translations and code, and I say so in every pull request. Corrections from native Arabic speakers are welcome.
 
