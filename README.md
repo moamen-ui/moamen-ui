@@ -1,4 +1,4 @@
-# Hi, I'm Moamen (مؤمن عبدالرؤف) 👋
+# Hi, I'm Moamen (مؤمن عبدالرؤوف) 👋
 
 Founder of [PinSay](https://pinsay.dev). Frontend architect in Riyadh with 16+ years of experience building and migrating large enterprise frontends (React, Angular, micro-frontends, Nx). I have worked with Arabic and RTL interfaces at scale.
 
