@@ -1,25 +1,40 @@
-# Hi, I'm Moamen (مؤمن عبدالرؤوف) 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Moamen Abdulraouf, مؤمن عبدالرؤوف. Frontend architect. Bringing open source to Arabic.">
+</picture>
 
-Founder of [PinSay](https://pinsay.dev). Frontend architect in Riyadh with 16+ years of experience building and migrating large enterprise frontends (React, Angular, micro-frontends, Nx). I have worked with Arabic and RTL interfaces at scale.
+Frontend architect in Riyadh with 16+ years of building enterprise systems for government, banking and education. I work on the hard parts of long-lived codebases: framework migrations, micro-frontends, internal SDKs and design systems. I also founded [PinSay](https://pinsay.dev) and started [Taareeb](https://github.com/moamen-ui/taareeb), which brings open source software to Arabic.
 
-## PinSay
+<!-- stats:start -->
+**190 merged pull requests in 164 open source projects**
+<!-- stats:end -->
 
-[PinSay](https://pinsay.dev) is click-to-comment feedback for web apps: your client, QA or PM clicks any element in the running app and says what to change, and your AI coding agent (Claude Code, Codex, Cursor or any agent) applies it to the code. Arabic and English, with full right-to-left support. Free plan, no card.
+Merged work includes [Angular](https://github.com/angular/angular/pull/72750) · [Swiper](https://github.com/nolimits4web/swiper/pull/8292) · [Vuetify](https://github.com/vuetifyjs/vuetify/pull/23476) · [Tabler](https://github.com/tabler/tabler/pull/3845) · [v2rayN](https://github.com/2dust/v2rayN/pull/10759) · [jadx](https://github.com/skylot/jadx/pull/3121) · [SiYuan](https://github.com/siyuan-note/siyuan/pull/22173) · [Nuclei](https://github.com/projectdiscovery/nuclei/pull/9059)
 
-[pinsay.dev](https://pinsay.dev) · [CLI](https://github.com/pinsay-dev/pinsay-cli) · [Browser extension](https://chromewebstore.google.com/detail/pinsay/mbigbdbfinpebboelnjfahidmcmepoek) · [YouTube](https://youtube.com/@pin_say)
+## Selected work
 
-## Open source: Taareeb (تعريب)
+- Designed and own a private React SDK used in 25+ applications across 2 Nx monorepos by a team of 11 developers.
+- Led a page-by-page migration of a large government platform from MVC and AngularJS to modern Angular, while it kept shipping.
+- Built PinSay end to end: .NET API, React dashboard, web component, npm CLI, browser extension and Figma plugin.
 
-I bring open source projects to Arabic: translations, right-to-left (RTL) layout fixes, Arabic fonts and Arabic docs. 54 pull requests so far, 14 merged, including PicGo, Dozzle, MDXEditor, django-jazzmin and docmd. The goal is to localize the popular and large projects.
+## Docs in Arabic · توثيق بالعربية
 
-My own Arabic-first project: **[Fahis (فاحِص)](https://github.com/pinsay-dev/fahis)**, an open-source framework for testing mobile and smart-TV apps, with Arabic text matching (diacritics, alef forms, digits) and RTL checks. [Benchmark](https://pinsay-dev.github.io/fahis/).
+Unofficial translations with full right-to-left layout.
 
-The full list, the contributing guide and a ready-made AI prompt (it reads each project's policy first) are in **[taareeb](https://github.com/moamen-ui/taareeb)**. Suggest a project or join in.
+| | Read | Source |
+| :-- | :-- | :-- |
+| **React** | [react-ar](https://moamen-ui.github.io/react-ar/) | [code](https://github.com/moamen-ui/react-ar) |
+| **Angular** | [angular-ar](https://moamen-ui.github.io/angular-ar/) | [code](https://github.com/moamen-ui/angular-ar) |
+| **Next.js** | [nextjs-ar](https://moamen-ui.github.io/nextjs-ar/) | [code](https://github.com/moamen-ui/nextjs-ar) |
+
+## Projects
+
+- **[Taareeb · تعريب](https://github.com/moamen-ui/taareeb)**: the open project behind this work, with the list of pull requests, a contributing guide and a ready-made AI prompt. Suggest a project or join in.
+- **[PinSay](https://pinsay.dev)**: click any element in a running web app, say what to change, and your AI coding agent applies it to the code. [CLI](https://github.com/pinsay-dev/pinsay-cli) · [Browser extension](https://chromewebstore.google.com/detail/pinsay/mbigbdbfinpebboelnjfahidmcmepoek) · [YouTube](https://youtube.com/@pin_say)
+- **[Fahis · فاحِص](https://github.com/pinsay-dev/fahis)**: Arabic-first test automation for mobile and smart-TV apps. [Benchmark](https://pinsay-dev.github.io/fahis/)
 
 I use AI tools to help prepare translations and code, and I say so in every pull request. Corrections from native Arabic speakers are welcome.
 
-## Stack
+**Works with** React · Angular · TypeScript · Nx · Module Federation · RxJS · NgRx · Tailwind CSS · SCSS · Arabic/RTL
 
-React · Angular · TypeScript · Nx · Module Federation · RxJS · NgRx · Tailwind
-
-[LinkedIn](https://www.linkedin.com/in/moamen/)
+[LinkedIn](https://www.linkedin.com/in/moamen/) · [pinsay.dev](https://pinsay.dev)
