@@ -28,6 +28,7 @@ Unofficial translations with full right-to-left layout.
 | **Next.js** | [nextjs-ar](https://moamen-ui.github.io/nextjs-ar/) | [code](https://github.com/moamen-ui/nextjs-ar) |
 | **NgRx** | [ngrx-ar](https://moamen-ui.github.io/ngrx-ar/) | [code](https://github.com/moamen-ui/ngrx-ar) |
 | **Vite** | [vite-ar](https://moamen-ui.github.io/vite-ar/) | [code](https://github.com/moamen-ui/vite-ar) |
+| **Svelte** | [svelte-ar](https://moamen-ui.github.io/svelte-ar/) | [code](https://github.com/moamen-ui/svelte-ar) |
 
 ## Projects
 
