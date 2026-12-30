@@ -26,6 +26,7 @@ Unofficial translations with full right-to-left layout.
 | **React** | [react-ar](https://moamen-ui.github.io/react-ar/) | [code](https://github.com/moamen-ui/react-ar) |
 | **Angular** | [angular-ar](https://moamen-ui.github.io/angular-ar/) | [code](https://github.com/moamen-ui/angular-ar) |
 | **Next.js** | [nextjs-ar](https://moamen-ui.github.io/nextjs-ar/) | [code](https://github.com/moamen-ui/nextjs-ar) |
+| **NgRx** | [ngrx-ar](https://moamen-ui.github.io/ngrx-ar/) | [code](https://github.com/moamen-ui/ngrx-ar) |
 
 ## Projects
 
