@@ -9,7 +9,7 @@ Frontend architect in Riyadh with 16+ years of building enterprise systems for g
 **192 merged pull requests in 166 open source projects**
 <!-- stats:end -->
 
-Merged work includes [Angular](https://github.com/angular/angular/pull/72750) · [Swiper](https://github.com/nolimits4web/swiper/pull/8292) · [Vuetify](https://github.com/vuetifyjs/vuetify/pull/23476) · [Tabler](https://github.com/tabler/tabler/pull/3845) · [v2rayN](https://github.com/2dust/v2rayN/pull/10759) · [jadx](https://github.com/skylot/jadx/pull/3121) · [SiYuan](https://github.com/siyuan-note/siyuan/pull/22173) · [Nuclei](https://github.com/projectdiscovery/nuclei/pull/9059)
+Merged work includes [Angular](https://github.com/angular/angular/pull/72750) · [MDN Web Docs](https://github.com/mdn/content/pull/46972) · [Swiper](https://github.com/nolimits4web/swiper/pull/8292) · [Vuetify](https://github.com/vuetifyjs/vuetify/pull/23476) · [Tabler](https://github.com/tabler/tabler/pull/3845) · [v2rayN](https://github.com/2dust/v2rayN/pull/10759) · [jadx](https://github.com/skylot/jadx/pull/3121) · [SiYuan](https://github.com/siyuan-note/siyuan/pull/22173) · [Nuclei](https://github.com/projectdiscovery/nuclei/pull/9059)
 
 ## Selected work
 
