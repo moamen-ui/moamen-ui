@@ -29,6 +29,7 @@ Unofficial translations with full right-to-left layout.
 | **NgRx** | [ngrx-ar](https://moamen-ui.github.io/ngrx-ar/) | [code](https://github.com/moamen-ui/ngrx-ar) |
 | **Vite** | [vite-ar](https://moamen-ui.github.io/vite-ar/) | [code](https://github.com/moamen-ui/vite-ar) |
 | **Svelte** | [svelte-ar](https://moamen-ui.github.io/svelte-ar/) | [code](https://github.com/moamen-ui/svelte-ar) |
+| **TypeScript** | [ts-docs-ar](https://moamen-ui.github.io/ts-docs-ar/) | [code](https://github.com/moamen-ui/ts-docs-ar) |
 
 ## Projects
 
